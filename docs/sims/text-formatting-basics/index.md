@@ -2,8 +2,10 @@
 title: "Text Formatting Basics"
 description: "Interactive typography styling: explore textSize, textLeading line spacing, textAlign horizontal/vertical anchors, and text bounds."
 quality_score: 90
-image: /sims/text-formatting-basics/text-formatting-basics.png
-og:image: /sims/text-formatting-basics/text-formatting-basics.png
+image: sims/text-formatting-basics/text-formatting-basics.png
+og:image: sims/text-formatting-basics/text-formatting-basics.png
+social:
+   cards: false
 ---
 
 # Text Formatting Basics

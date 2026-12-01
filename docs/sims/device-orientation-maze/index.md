@@ -2,8 +2,10 @@
 title: "Device Orientation Maze"
 description: "Simulate smartphone tilt sensors (Alpha, Beta, Gamma rotation angles) to navigate a rolling ball through a physical maze."
 quality_score: 90
-image: /sims/device-orientation-maze/device-orientation-maze.png
-og:image: /sims/device-orientation-maze/device-orientation-maze.png
+image: sims/device-orientation-maze/device-orientation-maze.png
+og:image: sims/device-orientation-maze/device-orientation-maze.png
+social:
+   cards: false
 ---
 
 # Device Orientation Maze

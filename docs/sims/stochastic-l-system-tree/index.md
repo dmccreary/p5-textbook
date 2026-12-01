@@ -2,8 +2,10 @@
 title: "Stochastic L-System Tree"
 description: "Generate recursive branching botanical trees with stochastic random angles, depth recursion, and wind oscillation."
 quality_score: 90
-image: /sims/stochastic-l-system-tree/stochastic-l-system-tree.png
-og:image: /sims/stochastic-l-system-tree/stochastic-l-system-tree.png
+image: sims/stochastic-l-system-tree/stochastic-l-system-tree.png
+og:image: sims/stochastic-l-system-tree/stochastic-l-system-tree.png
+social:
+   cards: false
 ---
 
 # Stochastic L-System Tree

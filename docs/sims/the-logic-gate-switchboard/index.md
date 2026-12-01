@@ -2,8 +2,10 @@
 title: "The Logic Gate Switchboard"
 description: "Wire up boolean logic gate switches (AND, OR, NOT, XOR, NAND) to route signals to a neon indicator sign."
 quality_score: 90
-image: /sims/the-logic-gate-switchboard/the-logic-gate-switchboard.png
-og:image: /sims/the-logic-gate-switchboard/the-logic-gate-switchboard.png
+image: sims/the-logic-gate-switchboard/the-logic-gate-switchboard.png
+og:image: sims/the-logic-gate-switchboard/the-logic-gate-switchboard.png
+social:
+   cards: false
 ---
 
 # The Logic Gate Switchboard

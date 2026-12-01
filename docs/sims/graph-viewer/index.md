@@ -2,9 +2,11 @@
 title: "Learning Graph Viewer"
 description: "View the learning graph and be able to search and filter by classification"
 quality_score: 60
-image: learning-graph.png
+image: sims/graph-viewer/learning-graph.png
 hide:
    toc
+social:
+   cards: false
 ---
 
 # Learning Graph Viewer

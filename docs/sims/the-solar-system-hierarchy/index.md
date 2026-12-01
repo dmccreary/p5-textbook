@@ -2,8 +2,10 @@
 title: "The Solar System Hierarchy"
 description: "Explore hierarchical matrix transformations with nested push(), translate(), rotate(), and pop() stacks (Sun -> Earth -> Moon)."
 quality_score: 90
-image: /sims/the-solar-system-hierarchy/the-solar-system-hierarchy.png
-og:image: /sims/the-solar-system-hierarchy/the-solar-system-hierarchy.png
+image: sims/the-solar-system-hierarchy/the-solar-system-hierarchy.png
+og:image: sims/the-solar-system-hierarchy/the-solar-system-hierarchy.png
+social:
+   cards: false
 ---
 
 # The Solar System Hierarchy

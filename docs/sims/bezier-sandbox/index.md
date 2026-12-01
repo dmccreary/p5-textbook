@@ -2,8 +2,10 @@
 title: "Bézier Control Point Sandbox"
 description: "Interactive cubic Bézier curve with 4 draggable anchor and control points, tangent guide lines, and p5.js bezier() code generator."
 quality_score: 90
-image: /sims/bezier-sandbox/bezier-sandbox.png
-og:image: /sims/bezier-sandbox/bezier-sandbox.png
+image: sims/bezier-sandbox/bezier-sandbox.png
+og:image: sims/bezier-sandbox/bezier-sandbox.png
+social:
+   cards: false
 ---
 
 # Bézier Control Point Sandbox

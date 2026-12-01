@@ -2,8 +2,10 @@
 title: "Polar Radar Sweeper"
 description: "Interactive radar sweep converting polar coordinates (radius r, angle θ) to Cartesian coordinates (x = r*cos θ, y = r*sin θ)."
 quality_score: 90
-image: /sims/polar-radar-sweeper/polar-radar-sweeper.png
-og:image: /sims/polar-radar-sweeper/polar-radar-sweeper.png
+image: sims/polar-radar-sweeper/polar-radar-sweeper.png
+og:image: sims/polar-radar-sweeper/polar-radar-sweeper.png
+social:
+   cards: false
 ---
 
 # Polar Radar Sweeper

@@ -1,9 +1,9 @@
 ---
 title: "Particle Physics Engine"
 description: "Interactive p5.js MicroSim for particle physics engine."
-image: /sims/particle-physics-engine/particle-physics-engine.png
-og:image: /sims/particle-physics-engine/particle-physics-engine.png
-twitter:image: /sims/particle-physics-engine/particle-physics-engine.png
+image: sims/particle-physics-engine/particle-physics-engine.png
+og:image: sims/particle-physics-engine/particle-physics-engine.png
+twitter:image: sims/particle-physics-engine/particle-physics-engine.png
 social:
    cards: false
 quality_score: 90

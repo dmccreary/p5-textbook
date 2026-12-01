@@ -2,8 +2,10 @@
 title: "Vector Dot Product Visualizer"
 description: "Rotate vector A relative to vector B to compute the dot product A · B = |A||B|cos(θ) with scalar projection and geometric angle readouts."
 quality_score: 90
-image: /sims/vector-dot-product-visualizer/vector-dot-product-visualizer.png
-og:image: /sims/vector-dot-product-visualizer/vector-dot-product-visualizer.png
+image: sims/vector-dot-product-visualizer/vector-dot-product-visualizer.png
+og:image: sims/vector-dot-product-visualizer/vector-dot-product-visualizer.png
+social:
+   cards: false
 ---
 
 # Vector Dot Product Visualizer

@@ -2,8 +2,10 @@
 title: "Scope Misconception Visualizer"
 description: "Explore variable shadowing, temporal dead zones, and var vs let/const lexical block scoping pitfalls."
 quality_score: 90
-image: /sims/scope-misconception-visualizer/scope-misconception-visualizer.png
-og:image: /sims/scope-misconception-visualizer/scope-misconception-visualizer.png
+image: sims/scope-misconception-visualizer/scope-misconception-visualizer.png
+og:image: sims/scope-misconception-visualizer/scope-misconception-visualizer.png
+social:
+   cards: false
 ---
 
 # Scope Misconception Visualizer

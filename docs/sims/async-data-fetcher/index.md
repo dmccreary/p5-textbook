@@ -2,8 +2,10 @@
 title: "Async Data Fetcher"
 description: "Visualize JavaScript asynchronous fetch(), Promise lifecycle states (Pending, Fulfilled, Rejected), and network packet transit."
 quality_score: 90
-image: /sims/async-data-fetcher/async-data-fetcher.png
-og:image: /sims/async-data-fetcher/async-data-fetcher.png
+image: sims/async-data-fetcher/async-data-fetcher.png
+og:image: sims/async-data-fetcher/async-data-fetcher.png
+social:
+   cards: false
 ---
 
 # Async Data Fetcher

@@ -2,8 +2,10 @@
 title: "Array Methods Visualizer"
 description: "Interactively step through functional array methods including map(), filter(), reduce(), and find() with visual memory transformations."
 quality_score: 90
-image: /sims/array-methods-visualizer/array-methods-visualizer.png
-og:image: /sims/array-methods-visualizer/array-methods-visualizer.png
+image: sims/array-methods-visualizer/array-methods-visualizer.png
+og:image: sims/array-methods-visualizer/array-methods-visualizer.png
+social:
+   cards: false
 ---
 
 # Array Methods Visualizer

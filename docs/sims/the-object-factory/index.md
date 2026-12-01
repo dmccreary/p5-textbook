@@ -2,8 +2,10 @@
 title: "The Object Factory"
 description: "OOP Class instantiation simulator: spawn autonomous object instances with custom properties, methods, and constructor parameters."
 quality_score: 90
-image: /sims/the-object-factory/the-object-factory.png
-og:image: /sims/the-object-factory/the-object-factory.png
+image: sims/the-object-factory/the-object-factory.png
+og:image: sims/the-object-factory/the-object-factory.png
+social:
+   cards: false
 ---
 
 # The Object Factory

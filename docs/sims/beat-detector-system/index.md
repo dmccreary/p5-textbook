@@ -2,8 +2,10 @@
 title: "Beat Detector System"
 description: "Simulate real-time audio FFT beat detection with dynamic thresholding, energy accumulation, and visual beat triggers."
 quality_score: 90
-image: /sims/beat-detector-system/beat-detector-system.png
-og:image: /sims/beat-detector-system/beat-detector-system.png
+image: sims/beat-detector-system/beat-detector-system.png
+og:image: sims/beat-detector-system/beat-detector-system.png
+social:
+   cards: false
 ---
 
 # Beat Detector System

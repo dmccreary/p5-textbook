@@ -2,8 +2,10 @@
 title: "Stage Lighting Setup"
 description: "3D WebGL stage lighting simulator: adjust Ambient, Directional, and Point light intensities on metallic, normal, and specular materials."
 quality_score: 90
-image: /sims/stage-lighting-setup/stage-lighting-setup.png
-og:image: /sims/stage-lighting-setup/stage-lighting-setup.png
+image: sims/stage-lighting-setup/stage-lighting-setup.png
+og:image: sims/stage-lighting-setup/stage-lighting-setup.png
+social:
+   cards: false
 ---
 
 # Stage Lighting Setup

@@ -2,8 +2,10 @@
 title: "Render Cycle and Frame Rate Monitor"
 description: "Measure real-time frame rates (FPS), frame render time in milliseconds, and the p5.js draw() loop execution lifecycle."
 quality_score: 90
-image: /sims/frame-rate-monitor/frame-rate-monitor.png
-og:image: /sims/frame-rate-monitor/frame-rate-monitor.png
+image: sims/frame-rate-monitor/frame-rate-monitor.png
+og:image: sims/frame-rate-monitor/frame-rate-monitor.png
+social:
+   cards: false
 ---
 
 # Render Cycle and Frame Rate Monitor

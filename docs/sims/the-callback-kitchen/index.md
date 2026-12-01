@@ -2,8 +2,10 @@
 title: "The Callback Kitchen"
 description: "Interactive kitchen simulation explaining asynchronous callback functions, event listeners, and non-blocking execution."
 quality_score: 90
-image: /sims/the-callback-kitchen/the-callback-kitchen.png
-og:image: /sims/the-callback-kitchen/the-callback-kitchen.png
+image: sims/the-callback-kitchen/the-callback-kitchen.png
+og:image: sims/the-callback-kitchen/the-callback-kitchen.png
+social:
+   cards: false
 ---
 
 # The Callback Kitchen

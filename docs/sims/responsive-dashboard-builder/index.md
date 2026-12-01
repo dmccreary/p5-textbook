@@ -2,8 +2,10 @@
 title: "Responsive Dashboard Builder"
 description: "Explore responsive UI layout patterns, breakpoint media queries, and adaptive multi-column dashboard card grids."
 quality_score: 90
-image: /sims/responsive-dashboard-builder/responsive-dashboard-builder.png
-og:image: /sims/responsive-dashboard-builder/responsive-dashboard-builder.png
+image: sims/responsive-dashboard-builder/responsive-dashboard-builder.png
+og:image: sims/responsive-dashboard-builder/responsive-dashboard-builder.png
+social:
+   cards: false
 ---
 
 # Responsive Dashboard Builder

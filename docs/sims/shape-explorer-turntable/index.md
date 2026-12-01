@@ -2,8 +2,10 @@
 title: "Shape Explorer Turntable"
 description: "Orbit around 3D WebGL primitive geometries on a rotating turntable: Box, Sphere, Cylinder, Cone, Torus, and Plane."
 quality_score: 90
-image: /sims/shape-explorer-turntable/shape-explorer-turntable.png
-og:image: /sims/shape-explorer-turntable/shape-explorer-turntable.png
+image: sims/shape-explorer-turntable/shape-explorer-turntable.png
+og:image: sims/shape-explorer-turntable/shape-explorer-turntable.png
+social:
+   cards: false
 ---
 
 # Shape Explorer Turntable

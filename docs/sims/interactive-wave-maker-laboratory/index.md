@@ -2,8 +2,10 @@
 title: "Interactive Wave Maker Laboratory"
 description: "Explore wave superposition and harmonic interference by synthesizing two traveling sine waves with adjustable amplitude, frequency, and phase."
 quality_score: 90
-image: /sims/interactive-wave-maker-laboratory/interactive-wave-maker-laboratory.png
-og:image: /sims/interactive-wave-maker-laboratory/interactive-wave-maker-laboratory.png
+image: sims/interactive-wave-maker-laboratory/interactive-wave-maker-laboratory.png
+og:image: sims/interactive-wave-maker-laboratory/interactive-wave-maker-laboratory.png
+social:
+   cards: false
 ---
 
 # Interactive Wave Maker Laboratory

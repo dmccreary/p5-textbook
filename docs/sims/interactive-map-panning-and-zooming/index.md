@@ -2,8 +2,10 @@
 title: "Interactive Map Panning and Zooming"
 description: "Explore matrix transformations for 2D viewport navigation: drag to pan and slider to zoom with coordinate transformation."
 quality_score: 90
-image: /sims/interactive-map-panning-and-zooming/interactive-map-panning-and-zooming.png
-og:image: /sims/interactive-map-panning-and-zooming/interactive-map-panning-and-zooming.png
+image: sims/interactive-map-panning-and-zooming/interactive-map-panning-and-zooming.png
+og:image: sims/interactive-map-panning-and-zooming/interactive-map-panning-and-zooming.png
+social:
+   cards: false
 ---
 
 # Interactive Map Panning and Zooming

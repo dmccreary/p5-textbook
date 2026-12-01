@@ -1,10 +1,12 @@
 ---
 title: "List of MicroSims for The Art of Processing"
 description: "A list of all the MicroSims used in the The Art of Processing course"
-image: /sims/index-screen-image.png
-og:image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
+og:image: sims/index-screen-image.png
 hide:
     toc
+social:
+   cards: false
 ---
 
 # List of MicroSims for The Art of Processing

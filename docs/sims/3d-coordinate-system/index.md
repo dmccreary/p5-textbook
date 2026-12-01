@@ -2,8 +2,10 @@
 title: "Interactive 3D Coordinate System"
 description: "Explore 3D WebGL Cartesian coordinates with interactive X, Y, and Z axis visualizers and coordinate readout."
 quality_score: 90
-image: /sims/3d-coordinate-system/3d-coordinate-system.png
-og:image: /sims/3d-coordinate-system/3d-coordinate-system.png
+image: sims/3d-coordinate-system/3d-coordinate-system.png
+og:image: sims/3d-coordinate-system/3d-coordinate-system.png
+social:
+   cards: false
 ---
 
 # Interactive 3D Coordinate System

@@ -2,8 +2,10 @@
 title: "Perlin Noise Terrain Generation"
 description: "Generate continuous organic heightmap terrain grids in 3D WebGL perspective using multi-octave 2D Perlin noise."
 quality_score: 90
-image: /sims/perlin-noise-terrain-generation/perlin-noise-terrain-generation.png
-og:image: /sims/perlin-noise-terrain-generation/perlin-noise-terrain-generation.png
+image: sims/perlin-noise-terrain-generation/perlin-noise-terrain-generation.png
+og:image: sims/perlin-noise-terrain-generation/perlin-noise-terrain-generation.png
+social:
+   cards: false
 ---
 
 # Perlin Noise Terrain Generation

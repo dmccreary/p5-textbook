@@ -2,8 +2,10 @@
 title: "The Color Compass"
 description: "Navigate HSB (Hue, Saturation, Brightness) color space with an interactive circular chromatic wheel and harmony markers."
 quality_score: 90
-image: /sims/the-color-compass/the-color-compass.png
-og:image: /sims/the-color-compass/the-color-compass.png
+image: sims/the-color-compass/the-color-compass.png
+og:image: sims/the-color-compass/the-color-compass.png
+social:
+   cards: false
 ---
 
 # The Color Compass

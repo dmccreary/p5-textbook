@@ -2,8 +2,10 @@
 title: "Arc and Angle Explorer"
 description: "Visualize p5.js arc drawing modes (OPEN, CHORD, PIE) with interactive start and stop angles in degrees and radians."
 quality_score: 90
-image: /sims/arc-angle-explorer/arc-angle-explorer.png
-og:image: /sims/arc-angle-explorer/arc-angle-explorer.png
+image: sims/arc-angle-explorer/arc-angle-explorer.png
+og:image: sims/arc-angle-explorer/arc-angle-explorer.png
+social:
+   cards: false
 ---
 
 # Arc and Angle Explorer

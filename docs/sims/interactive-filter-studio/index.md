@@ -2,8 +2,10 @@
 title: "Interactive Filter Studio"
 description: "Explore image processing 3x3 convolution kernels: Gaussian Blur, Sharpen, Ridge Edge Detection, and Emboss filters."
 quality_score: 90
-image: /sims/interactive-filter-studio/interactive-filter-studio.png
-og:image: /sims/interactive-filter-studio/interactive-filter-studio.png
+image: sims/interactive-filter-studio/interactive-filter-studio.png
+og:image: sims/interactive-filter-studio/interactive-filter-studio.png
+social:
+   cards: false
 ---
 
 # Interactive Filter Studio

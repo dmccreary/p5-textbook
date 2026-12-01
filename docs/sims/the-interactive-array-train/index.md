@@ -2,8 +2,10 @@
 title: "The Interactive Array Train"
 description: "Visualize array mutator operations (push, pop, shift, unshift, splice) as train cars on a railway track with index indicators."
 quality_score: 90
-image: /sims/the-interactive-array-train/the-interactive-array-train.png
-og:image: /sims/the-interactive-array-train/the-interactive-array-train.png
+image: sims/the-interactive-array-train/the-interactive-array-train.png
+og:image: sims/the-interactive-array-train/the-interactive-array-train.png
+social:
+   cards: false
 ---
 
 # The Interactive Array Train

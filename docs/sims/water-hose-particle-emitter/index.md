@@ -2,8 +2,10 @@
 title: "Water Hose Particle Emitter"
 description: "Draggable continuous water nozzle particle emitter simulating lifespan, gravity, and elastic barrier collisions."
 quality_score: 90
-image: /sims/water-hose-particle-emitter/water-hose-particle-emitter.png
-og:image: /sims/water-hose-particle-emitter/water-hose-particle-emitter.png
+image: sims/water-hose-particle-emitter/water-hose-particle-emitter.png
+og:image: sims/water-hose-particle-emitter/water-hose-particle-emitter.png
+social:
+   cards: false
 ---
 
 # Water Hose Particle Emitter

@@ -2,8 +2,10 @@
 title: "Scope Visualizer"
 description: "Interactive magnifying glass revealing variable accessibility across global, function, and local block scopes."
 quality_score: 90
-image: /sims/scope-visualizer/scope-visualizer.png
-og:image: /sims/scope-visualizer/scope-visualizer.png
+image: sims/scope-visualizer/scope-visualizer.png
+og:image: sims/scope-visualizer/scope-visualizer.png
+social:
+   cards: false
 ---
 
 # Scope Visualizer

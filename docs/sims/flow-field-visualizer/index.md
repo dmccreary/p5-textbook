@@ -2,8 +2,10 @@
 title: "Flow Field Visualizer"
 description: "Generate 2D Perlin noise vector flow fields with interactive particle tracers, noise scale adjustments, and trajectory trails."
 quality_score: 90
-image: /sims/flow-field-visualizer/flow-field-visualizer.png
-og:image: /sims/flow-field-visualizer/flow-field-visualizer.png
+image: sims/flow-field-visualizer/flow-field-visualizer.png
+og:image: sims/flow-field-visualizer/flow-field-visualizer.png
+social:
+   cards: false
 ---
 
 # Flow Field Visualizer

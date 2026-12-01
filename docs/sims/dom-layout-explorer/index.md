@@ -2,8 +2,10 @@
 title: "DOM Layout Explorer"
 description: "Interactive CSS Flexbox and Grid layout visualizer exploring justify-content, align-items, flex-direction, and responsive flow."
 quality_score: 90
-image: /sims/dom-layout-explorer/dom-layout-explorer.png
-og:image: /sims/dom-layout-explorer/dom-layout-explorer.png
+image: sims/dom-layout-explorer/dom-layout-explorer.png
+og:image: sims/dom-layout-explorer/dom-layout-explorer.png
+social:
+   cards: false
 ---
 
 # DOM Layout Explorer

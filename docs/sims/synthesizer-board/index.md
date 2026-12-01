@@ -1,9 +1,9 @@
 ---
 title: "Synthesizer Board"
 description: "Interactive p5.js MicroSim for synthesizer board."
-image: /sims/synthesizer-board/synthesizer-board.png
-og:image: /sims/synthesizer-board/synthesizer-board.png
-twitter:image: /sims/synthesizer-board/synthesizer-board.png
+image: sims/synthesizer-board/synthesizer-board.png
+og:image: sims/synthesizer-board/synthesizer-board.png
+twitter:image: sims/synthesizer-board/synthesizer-board.png
 social:
    cards: false
 quality_score: 90

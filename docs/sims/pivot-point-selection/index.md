@@ -2,8 +2,10 @@
 title: "Pivot Point Selection"
 description: "Explore matrix transformation order (translate then rotate vs rotate then translate) and custom rotation pivot points."
 quality_score: 90
-image: /sims/pivot-point-selection/pivot-point-selection.png
-og:image: /sims/pivot-point-selection/pivot-point-selection.png
+image: sims/pivot-point-selection/pivot-point-selection.png
+og:image: sims/pivot-point-selection/pivot-point-selection.png
+social:
+   cards: false
 ---
 
 # Pivot Point Selection

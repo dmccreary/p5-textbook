@@ -2,8 +2,10 @@
 title: "Shopping Cart Acceleration"
 description: "Apply interactive force vectors to a shopping cart to visualize Newton's Second Law F = m*a, acceleration, and friction."
 quality_score: 90
-image: /sims/shopping-cart-acceleration/shopping-cart-acceleration.png
-og:image: /sims/shopping-cart-acceleration/shopping-cart-acceleration.png
+image: sims/shopping-cart-acceleration/shopping-cart-acceleration.png
+og:image: sims/shopping-cart-acceleration/shopping-cart-acceleration.png
+social:
+   cards: false
 ---
 
 # Shopping Cart Acceleration

@@ -2,8 +2,10 @@
 title: "Mouse Speed Tracker"
 description: "Calculate real-time cursor velocity, acceleration, and motion vector angle using mouseX, pmouseX, and Pythagorean distance."
 quality_score: 90
-image: /sims/mouse-speed-tracker/mouse-speed-tracker.png
-og:image: /sims/mouse-speed-tracker/mouse-speed-tracker.png
+image: sims/mouse-speed-tracker/mouse-speed-tracker.png
+og:image: sims/mouse-speed-tracker/mouse-speed-tracker.png
+social:
+   cards: false
 ---
 
 # Mouse Speed Tracker

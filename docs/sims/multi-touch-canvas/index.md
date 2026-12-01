@@ -2,8 +2,10 @@
 title: "Multi-Touch Canvas"
 description: "Simulate multi-touch mobile gestures: multi-finger drawing, pinch-to-zoom distance tracking, and touch ID identification."
 quality_score: 90
-image: /sims/multi-touch-canvas/multi-touch-canvas.png
-og:image: /sims/multi-touch-canvas/multi-touch-canvas.png
+image: sims/multi-touch-canvas/multi-touch-canvas.png
+og:image: sims/multi-touch-canvas/multi-touch-canvas.png
+social:
+   cards: false
 ---
 
 # Multi-Touch Canvas

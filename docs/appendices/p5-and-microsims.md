@@ -26,4 +26,4 @@ Gathering events from fun activities provides several distinct advantages:
 
 ## Integrating MicroSim Data
 
-For more detailed information on how to integrate an intelligent textbook (like this one) with MicroSims into an external system, please see the appendix on [LMS Integration](../lms-integration/index.md). By leveraging universal embedding and event streaming, telemetry from these p5.js sketches can seamlessly communicate with Learning Record Stores (LRS) or other analytics backends, allowing for real-time dashboards of student comprehension.
+For more detailed information on how to integrate an intelligent textbook (like this one) with MicroSims into an external system, please see the appendix on [LMS Integration](lms-integration/index.md). By leveraging universal embedding and event streaming, telemetry from these p5.js sketches can seamlessly communicate with Learning Record Stores (LRS) or other analytics backends, allowing for real-time dashboards of student comprehension.

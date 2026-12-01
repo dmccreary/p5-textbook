@@ -2,8 +2,10 @@
 title: "Nested Grid Explorer"
 description: "Step through 2D nested for loops visually to understand row (i) and column (j) iteration order and cell coordinate calculation."
 quality_score: 90
-image: /sims/nested-grid-explorer/nested-grid-explorer.png
-og:image: /sims/nested-grid-explorer/nested-grid-explorer.png
+image: sims/nested-grid-explorer/nested-grid-explorer.png
+og:image: sims/nested-grid-explorer/nested-grid-explorer.png
+social:
+   cards: false
 ---
 
 # Nested Grid Explorer

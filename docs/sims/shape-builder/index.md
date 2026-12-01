@@ -1,9 +1,9 @@
 ---
 title: "Shape Builder"
 description: "Interactive p5.js MicroSim for shape builder."
-image: /sims/shape-builder/shape-builder.png
-og:image: /sims/shape-builder/shape-builder.png
-twitter:image: /sims/shape-builder/shape-builder.png
+image: sims/shape-builder/shape-builder.png
+og:image: sims/shape-builder/shape-builder.png
+twitter:image: sims/shape-builder/shape-builder.png
 social:
    cards: false
 quality_score: 95

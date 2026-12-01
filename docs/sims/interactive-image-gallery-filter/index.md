@@ -2,8 +2,10 @@
 title: "Interactive Image Gallery Filter"
 description: "Filter, search, and sort a responsive grid of generative artwork cards by category tags and color palettes."
 quality_score: 90
-image: /sims/interactive-image-gallery-filter/interactive-image-gallery-filter.png
-og:image: /sims/interactive-image-gallery-filter/interactive-image-gallery-filter.png
+image: sims/interactive-image-gallery-filter/interactive-image-gallery-filter.png
+og:image: sims/interactive-image-gallery-filter/interactive-image-gallery-filter.png
+social:
+   cards: false
 ---
 
 # Interactive Image Gallery Filter

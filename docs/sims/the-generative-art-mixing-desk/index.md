@@ -2,8 +2,10 @@
 title: "The Generative Art Mixing Desk"
 description: "Mixing console controlling generative visual parameters: symmetry, density, noise turbulence, color palette, and line weight."
 quality_score: 90
-image: /sims/the-generative-art-mixing-desk/the-generative-art-mixing-desk.png
-og:image: /sims/the-generative-art-mixing-desk/the-generative-art-mixing-desk.png
+image: sims/the-generative-art-mixing-desk/the-generative-art-mixing-desk.png
+og:image: sims/the-generative-art-mixing-desk/the-generative-art-mixing-desk.png
+social:
+   cards: false
 ---
 
 # The Generative Art Mixing Desk

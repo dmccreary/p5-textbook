@@ -2,8 +2,10 @@
 title: "Additive Color Mixer"
 description: "Explore RGB additive color mixing with overlapping spotlights, channel sliders, and Venn intersection analysis."
 quality_score: 90
-image: /sims/additive-color-mixer/additive-color-mixer.png
-og:image: /sims/additive-color-mixer/additive-color-mixer.png
+image: sims/additive-color-mixer/additive-color-mixer.png
+og:image: sims/additive-color-mixer/additive-color-mixer.png
+social:
+   cards: false
 ---
 
 # Additive Color Mixer

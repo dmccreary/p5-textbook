@@ -2,8 +2,10 @@
 title: "Kinetic Text to Points"
 description: "Interactive generative typography converting letter glyph points into spring-physics particles that scatter on hover and reform."
 quality_score: 90
-image: /sims/kinetic-text-to-points/kinetic-text-to-points.png
-og:image: /sims/kinetic-text-to-points/kinetic-text-to-points.png
+image: sims/kinetic-text-to-points/kinetic-text-to-points.png
+og:image: sims/kinetic-text-to-points/kinetic-text-to-points.png
+social:
+   cards: false
 ---
 
 # Kinetic Text to Points

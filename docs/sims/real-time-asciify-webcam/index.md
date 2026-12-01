@@ -2,8 +2,10 @@
 title: "Real-Time ASCIIfy Camera"
 description: "Convert video frames or synthetic generative graphics into real-time typography ASCII character density matrix art."
 quality_score: 90
-image: /sims/real-time-asciify-webcam/real-time-asciify-webcam.png
-og:image: /sims/real-time-asciify-webcam/real-time-asciify-webcam.png
+image: sims/real-time-asciify-webcam/real-time-asciify-webcam.png
+og:image: sims/real-time-asciify-webcam/real-time-asciify-webcam.png
+social:
+   cards: false
 ---
 
 # Real-Time ASCIIfy Camera

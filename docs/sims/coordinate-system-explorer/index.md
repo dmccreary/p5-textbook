@@ -2,8 +2,10 @@
 title: "Coordinate System Explorer"
 description: "Compare computer graphics canvas coordinates (origin at top-left, Y downwards) with traditional Cartesian coordinates."
 quality_score: 90
-image: /sims/coordinate-system-explorer/coordinate-system-explorer.png
-og:image: /sims/coordinate-system-explorer/coordinate-system-explorer.png
+image: sims/coordinate-system-explorer/coordinate-system-explorer.png
+og:image: sims/coordinate-system-explorer/coordinate-system-explorer.png
+social:
+   cards: false
 ---
 
 # Coordinate System Explorer

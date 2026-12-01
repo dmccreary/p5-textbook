@@ -2,8 +2,10 @@
 title: "Waveform Visualizer & Hearer"
 description: "Oscilloscope visualizing the 4 fundamental audio synthesizer waveforms: Sine, Square, Triangle, and Sawtooth with frequency controls."
 quality_score: 90
-image: /sims/waveform-visualizer-hearer/waveform-visualizer-hearer.png
-og:image: /sims/waveform-visualizer-hearer/waveform-visualizer-hearer.png
+image: sims/waveform-visualizer-hearer/waveform-visualizer-hearer.png
+og:image: sims/waveform-visualizer-hearer/waveform-visualizer-hearer.png
+social:
+   cards: false
 ---
 
 # Waveform Visualizer & Hearer

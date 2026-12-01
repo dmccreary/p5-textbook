@@ -2,8 +2,10 @@
 title: "CORS Blockage Visualization"
 description: "Demonstrate Cross-Origin Resource Sharing (CORS) security mechanisms, origin headers, and preflight OPTIONS checks."
 quality_score: 90
-image: /sims/cors-blockage-visualization/cors-blockage-visualization.png
-og:image: /sims/cors-blockage-visualization/cors-blockage-visualization.png
+image: sims/cors-blockage-visualization/cors-blockage-visualization.png
+og:image: sims/cors-blockage-visualization/cors-blockage-visualization.png
+social:
+   cards: false
 ---
 
 # CORS Blockage Visualization

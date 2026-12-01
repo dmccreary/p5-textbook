@@ -2,8 +2,10 @@
 title: "Interactive Flocking Fireworks"
 description: "Combine Reynolds Boids flocking rules (Separation, Alignment, Cohesion) with interactive click-triggered firework particle bursts."
 quality_score: 90
-image: /sims/interactive-flocking-fireworks/interactive-flocking-fireworks.png
-og:image: /sims/interactive-flocking-fireworks/interactive-flocking-fireworks.png
+image: sims/interactive-flocking-fireworks/interactive-flocking-fireworks.png
+og:image: sims/interactive-flocking-fireworks/interactive-flocking-fireworks.png
+social:
+   cards: false
 ---
 
 # Interactive Flocking Fireworks

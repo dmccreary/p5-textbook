@@ -2,8 +2,10 @@
 title: "Orbital Mechanics Simulator"
 description: "Simulate gravitational orbital mechanics with central mass attraction, velocity vectors, elliptical orbits, and escape velocity."
 quality_score: 90
-image: /sims/orbital-mechanics-simulator/orbital-mechanics-simulator.png
-og:image: /sims/orbital-mechanics-simulator/orbital-mechanics-simulator.png
+image: sims/orbital-mechanics-simulator/orbital-mechanics-simulator.png
+og:image: sims/orbital-mechanics-simulator/orbital-mechanics-simulator.png
+social:
+   cards: false
 ---
 
 # Orbital Mechanics Simulator

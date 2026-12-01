@@ -2,8 +2,10 @@
 title: "Interactive Filter Sweep on Noise"
 description: "Interactive audio filter frequency sweeper: Low-Pass, High-Pass, and Band-Pass frequency response on noise signals."
 quality_score: 90
-image: /sims/interactive-filter-sweep-on-noise/interactive-filter-sweep-on-noise.png
-og:image: /sims/interactive-filter-sweep-on-noise/interactive-filter-sweep-on-noise.png
+image: sims/interactive-filter-sweep-on-noise/interactive-filter-sweep-on-noise.png
+og:image: sims/interactive-filter-sweep-on-noise/interactive-filter-sweep-on-noise.png
+social:
+   cards: false
 ---
 
 # Interactive Filter Sweep on Noise

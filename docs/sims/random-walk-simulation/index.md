@@ -2,8 +2,10 @@
 title: "Random Walk Simulation"
 description: "Compare Brownian uniform random walks, Gaussian distribution walks, and Lévy Flight jumps with live spatial distribution trails."
 quality_score: 90
-image: /sims/random-walk-simulation/random-walk-simulation.png
-og:image: /sims/random-walk-simulation/random-walk-simulation.png
+image: sims/random-walk-simulation/random-walk-simulation.png
+og:image: sims/random-walk-simulation/random-walk-simulation.png
+social:
+   cards: false
 ---
 
 # Random Walk Simulation

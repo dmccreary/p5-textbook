@@ -2,8 +2,10 @@
 title: "Exploring Shaders"
 description: "Interactive GLSL pixel fragment shader laboratory simulating wave ripples, color gradients, and time-based uniform variables."
 quality_score: 90
-image: /sims/exploring-shaders/exploring-shaders.png
-og:image: /sims/exploring-shaders/exploring-shaders.png
+image: sims/exploring-shaders/exploring-shaders.png
+og:image: sims/exploring-shaders/exploring-shaders.png
+social:
+   cards: false
 ---
 
 # Exploring Shaders

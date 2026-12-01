@@ -2,8 +2,10 @@
 title: "Spectrum Analyzer"
 description: "Audio Fast Fourier Transform (FFT) spectrum visualizer displaying 5 frequency bands: Bass, LowMid, Mid, HighMid, and Treble."
 quality_score: 90
-image: /sims/spectrum-analyzer/spectrum-analyzer.png
-og:image: /sims/spectrum-analyzer/spectrum-analyzer.png
+image: sims/spectrum-analyzer/spectrum-analyzer.png
+og:image: sims/spectrum-analyzer/spectrum-analyzer.png
+social:
+   cards: false
 ---
 
 # Spectrum Analyzer

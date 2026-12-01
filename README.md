@@ -94,13 +94,18 @@ Compile the static HTML and assets into the `site/` folder:
 mkdocs build --strict
 ```
 
-### Deployment
-
-Deploy the site directly to GitHub Pages:
+This book also builds with [Zensical](https://github.com/zensical/zensical),
+the Rust-based successor to MkDocs from the Material team:
 
 ```bash
-conda run -n mkdocs mkdocs gh-deploy
+conda run -n zensical zensical build -s
 ```
+
+### Deployment
+
+The site deploys automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main`, building with
+Zensical and publishing to GitHub Pages. There is no manual deploy step.
 
 ---
 
@@ -147,8 +152,10 @@ p5-textbook/
 │   ├── license.md                 # CC BY-NC-SA 4.0 license deed
 │   ├── css/                       # Custom styles (admonitions & mascot)
 │   └── img/                       # Cover art & mascot poses
-├── plugins/
-│   └── social_override.py         # Social media preview meta-tag hook
+├── overrides/
+│   └── main.html                  # Social media preview meta-tag override
+├── hooks/
+│   └── mkdocs_serve_warning.py    # Warns when `mkdocs serve` is used instead of Zensical
 ├── scripts/                       # Verification & utility scripts
 ├── mkdocs.yml                     # Site configuration & navigation
 └── README.md                      # Repository overview & getting started

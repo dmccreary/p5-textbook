@@ -2,8 +2,10 @@
 title: "The Magnifying Glass Array Translator"
 description: "Translate 2D pixel coordinates (x, y) into 1D flat memory indices index = 4*(y*width + x) for pixels[] manipulation."
 quality_score: 90
-image: /sims/the-magnifying-glass-array-translator/the-magnifying-glass-array-translator.png
-og:image: /sims/the-magnifying-glass-array-translator/the-magnifying-glass-array-translator.png
+image: sims/the-magnifying-glass-array-translator/the-magnifying-glass-array-translator.png
+og:image: sims/the-magnifying-glass-array-translator/the-magnifying-glass-array-translator.png
+social:
+   cards: false
 ---
 
 # The Magnifying Glass Array Translator

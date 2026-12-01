@@ -2,8 +2,10 @@
 title: "The Great Easing Race"
 description: "Race 4 easing functions side-by-side: Linear, EaseInQuad, EaseOutBounce, and EaseInOutCubic across synchronized tracks."
 quality_score: 90
-image: /sims/the-great-easing-race/the-great-easing-race.png
-og:image: /sims/the-great-easing-race/the-great-easing-race.png
+image: sims/the-great-easing-race/the-great-easing-race.png
+og:image: sims/the-great-easing-race/the-great-easing-race.png
+social:
+   cards: false
 ---
 
 # The Great Easing Race

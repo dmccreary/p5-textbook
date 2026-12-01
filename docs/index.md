@@ -1,11 +1,13 @@
 ---
 title: The Art of Processing
 description: An interactive intelligent textbook about the p5.js processing library and how to use it to teach computational thinking.
-image: /img/cover.png
-og:image: /img/cover.png
-twitter:image: /img/cover.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
 hide:
   - toc
+social:
+   cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}
