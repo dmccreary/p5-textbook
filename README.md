@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/p5-textbook/)
 [![Built with Google Antigravity](https://img.shields.io/badge/Built%20with-Google%20Antigravity-4285F4?logo=google&logoColor=white)](https://antigravity.google)
 [![p5.js](https://img.shields.io/badge/p5.js-ED225D?logo=p5.js&logoColor=white)](https://p5js.org/)
@@ -73,7 +74,8 @@ cd p5-textbook
 Install MkDocs and Material for MkDocs:
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Local Development
@@ -82,6 +84,7 @@ Launch the local development server with live reloading:
 
 ```bash
 mkdocs serve
+# or: conda run -n zensical zensical serve
 ```
 
 Open your browser and navigate to `http://127.0.0.1:8000/` (or `http://localhost:8000/`).
@@ -206,6 +209,7 @@ This textbook is made possible by open-source tools and creative coding communit
 - **[Google Antigravity](https://antigravity.google)** — AI-assisted agentic authoring and educational development environment.
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** by Martin Donath — For the documentation theme.
 - **[MkDocs](https://www.mkdocs.org/)** — Fast static site generator.
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with.
 - **[vis-network](https://visjs.org/)** — Interactive graph visualization.
 
 ---
